@@ -1,0 +1,27 @@
+spring:
+
+  application:
+    name: service
+
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/order_management?useSSL=false&serverTimezone=UTC
+    username: root
+    password: password123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+
+security:
+  secretKey: 5367566859703373367639792F423F452848284D6251655468576D5A71347437
